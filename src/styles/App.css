@@ -34,7 +34,17 @@ a {
   color: #fff;
 }
 
-.ProjectText {
+.vulnCard button {
+  background: transparent;
+  border: 1px solid #52525b;
+  color: #fff;
+}
+
+.projectCard:hover span {
+  text-shadow: 2px 2px 2px black;
+} 
+
+.sectionText {
   color: white;
   font-size: 3rem;
   font-weight: 700;
@@ -59,9 +69,45 @@ button {
   box-shadow: 0px 0px 105px 45px #0f0f0f;
 }
 
+.tagList {
+  z-index: 20;
+  display: flex;
+  flex-wrap: wrap;
+  margin-bottom: min(5%, 100%);
+}
+
+.tag {
+  border-radius: 10%;
+  border-width: 1px;
+  margin: 1% 1% 1% 1%;
+  border-style: solid;
+  border-color: #3d3d3d;
+  background-color: #0f0f0f5a;
+}
+
 html, body {
   margin: 0;
   padding: 0;
   width: 100%;
   height: 100%;
+}
+
+.carouselContainer {
+  max-width: 80%;
+  margin: 0 auto;
+  padding: 0 3rem;
+}
+
+.vulnCard {
+  width: 80%;
+  position: relative;
+  border-radius: 10px;
+  background-color: #0f0f0fea;
+}
+
+@media screen and (max-width: 767px){
+  .carouselContainer {
+    max-width: 95%;
+    padding: 0 2.7rem;
+  }
 }

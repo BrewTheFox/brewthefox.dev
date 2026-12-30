@@ -7,6 +7,7 @@ import { ReactLenis } from 'lenis/react'
 import Hero from './components/hero';
 import ResponsiveHero from './components/responsiveHero';
 import MyProjects from './components/projects';
+import { ToastContainer } from 'react-toastify';
 
 function App() {
   const [isMobile, setIsMobile] = useState(false);
@@ -28,6 +29,8 @@ function App() {
       }}>
         <MyProjects/>
       </div>
+
+      <ToastContainer theme='dark'/>
     </ReactLenis>
   )
 }
